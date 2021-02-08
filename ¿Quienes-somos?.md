@@ -10,6 +10,8 @@ Tengo 29 años, nací en Duitama, Boyacá. Soy estudiante de septimo semestre de
 
 #### Andres Mauricio Garcia
 
+![Andres](https://lh3.googleusercontent.com/1DECx9m5pT37XQSkqIID3Lcs0zZ7fjB-T_nqh60JggxqZbvf3ThkiDpZpqdI54ujtxlDi067NlAsGQpI02vh-d4LA8IN3iB2rLL4_ZPneWH4rofzBWJ4435aHGSqd-jqY9OcOwqo5S7nfDtO_ji3mGSe1qTT13LP6gCj5pvHVGK-fKos5KJKB04IJ8nQx4qajjPcw9k3rcS-Wm0NTg1s6b-nSUz8axhJsb1IHOqcODdBUmGIv06sdKioJ51qpAx7wAmiS3uIgK_RvDGo1ol9H8C3JVVn0stySQLSnD2yExndgUZNQMsEIBlBtSeHM7uYniDQMLF2TIIM6_rdUf_qKPDpqjD0Sa4OSqqBOwIxdnOrFt-ypEzBEmWivXLIr5WcJuhMOwj0iast1EEt__nJUZdfDFRsbW7HpMkcMfy4Qy1pBaurTN_WLFhQUbcL5USrk3PcTiaGce0BwTT5hTFb6NrwdcgGdpw-5N9LUL99rxdXAzNbAHtHyC0CRDOwcATQrqOy-TjAn7mlZ3oED0lSQFK_geBGv9hMTXHVPzguAAOCpsvbjpRIC7zCJsDzfqBEjIZtfFO_gCZscm1vXz1UM82KHTEJFBqlfodIV6mmOxgi3AaprKzMqWYs-MZvN2glijEbxGqgeiSn_lgQ7LqMsDRMRaX22IEx6fcQBuHfCCbWmBf7PYWwcj_rJLJoY-c=w283-h405-no?authuser=0)
+
 Soy Andres Mauricio Garcia Mutis, Joven de nacionalidad Colombiana, naci el tres (3) de Marzo (3) de 1997 estudiante de Octavo semestre de ingeniería de sistemas, me interesa el desarrollo de software, la seguridad de dispositivos móviles y sistemas de encriptación . En mi tiempo libre leo novelas de ficción y juego videojuegos de tipo de disparos o estrategia.
 
 #### Anggie Carolina Correa Sánchez
