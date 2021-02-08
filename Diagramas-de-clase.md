@@ -1,1 +1,1 @@
-aa
+A continuación encontraras el diagrama UML de clases inicial del proyecto.
