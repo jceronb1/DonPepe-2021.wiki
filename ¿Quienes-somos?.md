@@ -1,4 +1,4 @@
-Somos **Vacaμ**, un grupo de estudiantes de ingenieria de sistemas en la Pontificia Universidad Javeriana y hacemos parte de la clase de Introduccion a la computacion movil. 
+Somos **Vacaμ**, un grupo de estudiantes de ingeniería de sistemas en la Pontificia Universidad Javeriana y hacemos parte de la clase de Introducción a la computación móvil. 
 
 ## Integrantes
 
@@ -6,13 +6,13 @@ Somos **Vacaμ**, un grupo de estudiantes de ingenieria de sistemas en la Pontif
 
 ![Jorge](https://lh3.googleusercontent.com/ycD8AmvdfPgOqgLeHborBghBEaT9AXYCP1GVlpWnO36CBCVy4vjz8fCS0AIiH6-_AYKo6sAwrV-1r1FLKurmFlVXykJOAKGDuzHd3SB90QYQxI4_1Bs9XZD07fsn4IgCJlGLgcUVPGrPK8Neyr1to7Jlj9IV6LdERAXis8cfA0oKeatYpn-FIumoIV-oM8QY9s-TSLKe5U7DjBHOBrCnY3wy7JIVPNCVUYu7EQPDjPk8lMMSUcUZ_mWj_jPV3bFAHIJ1s22IJ1nJh02QA0fZrQJYZafGFD3GhJxNC8OnqPbBANYObbbd2uEivKLX2SS34UsiAu4A6EgcbqodKf0vvukCaItdbORXO5L9i9XOKYGB_10NUyPu9ca6uzn39X7idlapcpIIy7pJdGNOskfrNRn2gOb4TGY6taxHsY922kwFzZNY8KWrvleLHn_SvOr4feM9L5oti2odC-v_5UhAeYtbQtJ1HKJVnRrATtE-s5OasGXSCKtbRaJDd6DWzjlyoxyiA67qMD8tHmIkrenJyKFquBoMhPV5Phh_fY4WIfyXBrFAcJTybdMZs16Sgm7HfLXNQwPW2K79dquc6FUhnC-iJdr1GwSDMfzrVyQUTku9rzzuiws7VzvaEwbcaQ-zgEjsdnaH8BxJTu4WF87Cx5Q7ASQD8WoZE9YwmSpLXeMOlZPjpsaiWUFtX0FT1eE=w516-h554-no?authuser=0)
 
-Tengo 29 años, nací en Duitama, Boyacá. Soy estudiante de septimo semestre de la javeriana. He trabajado en el mundo de las TIC desde hace varios años. Me he desarrollado en el campo de desarrollo de software, devOps y ejecución de proyectos _agile_. El campo que más me gusta es la arquitectura de software y la ingenieria del caos
+Tengo 29 años, nací en Duitama, Boyacá. Soy estudiante de séptimo semestre de la javeriana. He trabajado en el mundo de las TIC desde hace varios años. Me he desarrollado en el campo de desarrollo de software, devOps y ejecución de proyectos _agile_. El campo que más me gusta es la arquitectura de software y la ingeniería del caos
 
 #### Andres Mauricio Garcia
 
 ![Andres](https://lh3.googleusercontent.com/1DECx9m5pT37XQSkqIID3Lcs0zZ7fjB-T_nqh60JggxqZbvf3ThkiDpZpqdI54ujtxlDi067NlAsGQpI02vh-d4LA8IN3iB2rLL4_ZPneWH4rofzBWJ4435aHGSqd-jqY9OcOwqo5S7nfDtO_ji3mGSe1qTT13LP6gCj5pvHVGK-fKos5KJKB04IJ8nQx4qajjPcw9k3rcS-Wm0NTg1s6b-nSUz8axhJsb1IHOqcODdBUmGIv06sdKioJ51qpAx7wAmiS3uIgK_RvDGo1ol9H8C3JVVn0stySQLSnD2yExndgUZNQMsEIBlBtSeHM7uYniDQMLF2TIIM6_rdUf_qKPDpqjD0Sa4OSqqBOwIxdnOrFt-ypEzBEmWivXLIr5WcJuhMOwj0iast1EEt__nJUZdfDFRsbW7HpMkcMfy4Qy1pBaurTN_WLFhQUbcL5USrk3PcTiaGce0BwTT5hTFb6NrwdcgGdpw-5N9LUL99rxdXAzNbAHtHyC0CRDOwcATQrqOy-TjAn7mlZ3oED0lSQFK_geBGv9hMTXHVPzguAAOCpsvbjpRIC7zCJsDzfqBEjIZtfFO_gCZscm1vXz1UM82KHTEJFBqlfodIV6mmOxgi3AaprKzMqWYs-MZvN2glijEbxGqgeiSn_lgQ7LqMsDRMRaX22IEx6fcQBuHfCCbWmBf7PYWwcj_rJLJoY-c=w283-h405-no?authuser=0)
 
-Soy Andres Mauricio Garcia Mutis, Joven de nacionalidad Colombiana, naci el tres (3) de Marzo (3) de 1997 estudiante de Octavo semestre de ingeniería de sistemas, me interesa el desarrollo de software, la seguridad de dispositivos móviles y sistemas de encriptación . En mi tiempo libre leo novelas de ficción y juego videojuegos de tipo de disparos o estrategia.
+Soy Andres Mauricio Garcia Mutis, Joven de nacionalidad Colombiana, nací el tres (3) de Marzo (3) de 1997 estudiante de Octavo semestre de ingeniería de sistemas, me interesa el desarrollo de software, la seguridad de dispositivos móviles y sistemas de cifrado . En mi tiempo libre leo novelas de ficción y juego videojuegos de tipo de disparos o estrategia.
 
 #### Anggie Carolina Correa Sánchez
 
