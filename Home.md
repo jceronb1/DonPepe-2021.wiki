@@ -1,4 +1,8 @@
-Hola, bienvenido a la wiki de Don Pepe
+Hola, bienvenido a la wiki de Don Pepe.
+
+Don Pepe es una applicacion movil que perimite a los usuarios registrarse, vender y comprar productos.
+
+* 
 
 ## ¿Quienes somos?
 
