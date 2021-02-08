@@ -1,16 +1,7 @@
 Hola, bienvenido a la wiki de Don Pepe.
 
-Don Pepe es una applicacion movil que perimite a los usuarios registrarse, vender y comprar productos.
+Don Pepe es una applicacion movil que perimite a los usuarios registrarse, vender y comprar productos. Aquí encontraras el diagrama de casos de uso del proyecto, el diagrama de clases en UML y la información de los integrantes del grupo que desarrolla la applicación.
 
-* 
-
-## ¿Quienes somos?
-
-Somos **Vacaμ**, un grupo de estudiantes de ingenieria de sistemas en la Pontificia Universidad Javeriana y hacemos parte de la clase de Introduccion a la computacion movil. 
-
-## Integrantes
-
-* Jorge Gómez
-* Anggie Carolina
-* Luis Manuel Peñaranda
-* Andres Mauricio Garcia
+* [Diagrama de casos de uso](https://github.com/jceronb1/DonPepe-2021/wiki/Diagrama-de-casos-de-uso)
+* [Diagrama de clases](https://github.com/jceronb1/DonPepe-2021/wiki/Diagrama-de-clases)
+* [¿Quienes somos?](https://github.com/jceronb1/DonPepe-2021/wiki/%C2%BFQuienes-somos%3F)
