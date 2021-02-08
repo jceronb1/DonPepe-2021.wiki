@@ -6,7 +6,7 @@ Somos **Vacaμ**, un grupo de estudiantes de ingenieria de sistemas en la Pontif
 
 ## Integrantes
 
-### Jorge Gómez
-### Anggie Carolina
-### Luis Manuel Peñaranda
-### Andres Mauricio Garcia
+* Jorge Gómez
+* Anggie Carolina
+* Luis Manuel Peñaranda
+* Andres Mauricio Garcia
