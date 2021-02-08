@@ -1,1 +1,12 @@
-Welcome to the DonPepe-2021 wiki!
+Hola, bienvenido a la wiki de Don Pepe
+
+## ¿Quienes somos?
+
+Somos **Vacaμ**, un grupo de estudiantes de ingenieria de sistemas en la Pontificia Universidad Javeriana y hacemos parte de la clase de Introduccion a la computacion movil. 
+
+## Integrantes
+
+* Jorge Gómez
+* Anggie Carolina
+* Luis Manuel Peñaranda
+* Andres Mauricio Garcia
