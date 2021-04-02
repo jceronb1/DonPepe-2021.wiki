@@ -4,25 +4,25 @@ Somos **Vacaμ**, un grupo de estudiantes de ingeniería de sistemas en la Ponti
 
 #### Jorge Andrés Gómez Gayón
 
-![Jorge](https://lh3.googleusercontent.com/EUqYzMlWQa_-W7OTzLKfsSvXLpqS3UPdQrneXdgm3Q7TqdJdqmqQqPC9_LK1Lt1KQzRzfuws3Pczo2Q1KttxpG81DpK9DyIixESCrammpBKVL8yfaa6FpOww0Q0wztwRlmmN-PAjEKT0CCeDVY_OT36yKxUJyL2RTXuk-vwiUN-pO5wDdCGdIHrjMG_fstJEjn6Nc1uZwFAFb9nt-BnOYFkK7wFlkhP82hSfyMH5cKZRHVQUaYHTcV85WjIEEDTCf86S1gKr9BBW5PonKAWptEc6fWbgr7yvO27R7O39vqxUPumBVT9JyWklvkqJPymSNjNVrrsfnSkojOXj3Pnx3byfTW35DWTeDK1E6Qo6MnYjXLzEkgEs3wlvpu525hweKgHw710vj6CTdUGJFdyTQ3ASj-yQiM1uczEL_ce1gS4S5Mh9Wrzy1AV8lkxgXlLdDzp2TLFy1QWFUIS-0KXEUIQMiTNaSepKiEbOcl6dLZPxs9h0Ek0zh3SiDH0wnV3-L8v5s0WjsHFzN7L0tT2Rpg-i5XcTqFZJ7M8jrtYYu_5A4CGUTBNml_MjcOnkSPYSj-xmu03dW0MY4xkvC_xZaiLwSNh7yLKWKCjJonAMn4YPnsfnggMAoCkono-LPMpWqH4ugv2gwKj4xc7EA7RxM26LDP5Y40pFf3X9SGa1snT9JsxkKY89jK-bRzWsHo8=w221-h237-no?authuser=0)
+![Jorge](https://github.com/jceronb1/DonPepe-2021/blob/master/images/jorge.png)
 
 Tengo 29 años, nací en Duitama, Boyacá. Soy estudiante de séptimo semestre de la javeriana. He trabajado en el mundo de las TIC desde hace varios años. Me he desarrollado en el campo de desarrollo de software, devOps y ejecución de proyectos _agile_. El campo que más me gusta es la arquitectura de software y la ingeniería del caos
 
 #### Andres Mauricio Garcia
 
-![Andres](https://lh3.googleusercontent.com/xM-4AXVfX3BWmXYVz08U4BN1UXsr7p8HxdfTdn-cONNiNih-OfBV1h18AR_hMpds3-lNCtzaxmnL3R4ULMFPBv05TOKzL3tH8_9BZ09LutN0vHlHOd-fcT7HnuabYlOi7g8_oRU5osmMv_4ams2stek9CAP0AJ8D-I6zrELTPaNFUDQ_VXP-IMnUXwFzRRwLSyvSnmLlCv_spSuveJhfY17kQ7ZSssbmK9jVcJ6-HV241B1oN6rg-V4fog3DlHmAOiP606faanWRnuOBwxq4xUIz71HXItXgnj2cCAnUhCYTOfPl5-EJ8nJ1dVWQdLF7V_XorpmHidB1FVvjh9lK0BddIy2tgNQGc4euRsrdx6OY8FXsU3AT2e03CBJpn8T4WcwYf5eZGAN1PY0vP18Ui_hLDzOJ0rAz_4GHMfhD8kTVxUPNplowDhUAtBzW6x0coToppqXYS7GOXnJPod_kxH10Hs0PuVgUQq3KhUIA_QcedkFDejaK-EE2uDYEtlZTMIf5tcrciayDtFontIRU4X8xBF5ERXEhi2J1o4SS15RBA2kQY7N2ha7JfnBSDV_dNcb-b__roDTQtSBXEqqHkP8ykCruXAlfQL_KpKWcxzrxJDErRDGKYBtM0OIQVQ36FO4rUtc0RSJudQXP9q34fV2XNZayEK1Uf4rggWBIWlVr8d7X7g_xvmOD_0w6YQo=w364-h647-no?authuser=0)
+![Andres](https://github.com/jceronb1/DonPepe-2021/blob/master/images/andres.jpeg)
 
 Soy Andres Mauricio Garcia Mutis, Joven de nacionalidad Colombiana, nací el tres (3) de Marzo (3) de 1997 estudiante de Octavo semestre de ingeniería de sistemas, me interesa el desarrollo de software, la seguridad de dispositivos móviles y sistemas de cifrado . En mi tiempo libre leo novelas de ficción y juego videojuegos de tipo de disparos o estrategia.
 
 #### Anggie Carolina Correa Sánchez
 
-![Anggie](https://lh3.googleusercontent.com/PWjReFl0Osk2ZaJd8E2D6ko-VrZtBKLNB2U0XzNN2H1kEcsqQd1VPzQxu2t0DidmShzG5cgq6_O3Fc8qsuqYttiV_V0Mf4xHpfqK5Ofuhen82itJ1MXTsgubj3q79r1iYk2zHZT82tINiTGKUm3FJseoVHqDgglGyCLTQ3ADL7rAnBPbaUyP8WXt0a6wFAL7NZREN9SEArdpic9nz27APJcSk77EB5uD9VtP05W2k7rStKT_WCDYTsVE98xv9Qo7epV7awyOpS87szBSXjxyrVrYkdfkx_PXK0Yx7b3zcPTOap-e4VlfiX4cAH3QbCbzaCiQOjR-jQsfyUGS-mHI270A_HAs2NCwfNm7sUYLLNKM_H7GmdbD2sFkYluBhX4Zjk79lls_6RmVD5wYMskA5l4-QsQJFb_D6vnnvZoZVg76ANcDL_1tRNSe3P05A9g7jHICLusAGRsdQi3OZMk-Ft888nHVwiBiLeB1CYGCKQkqA0OdazlB7Qh63sksQTp2OswgTGgVXlkBJbn-cKbVyKSuSl7oWaCv7K6LekXmictz5zPVAxMGjMd7TJcmf4SdF6i0WT2sSgjykxSM7gSnOaO3EPYq6ZGDBSbFTJsHZDflUXAxxG9_atv6ArMMlWArsXhVFu7I8w_W_0jwBIKH7grTKyrJvOiv94KdMWCARVTjH3Hm_Bd_ZFmgP70jDC4=w486-h647-no?authuser=0)
+![https://github.com/jceronb1/DonPepe-2021/blob/master/images/anggie.jpeg](Anggie)
 
 Nací el 26 de octubre de 1997 en Bogotá, Colombia. Estudiante de noveno semestre de ingeniería de sistemas de la universidad javeriana, considero la materia de computación móvil fundamental para mi desarrollo profesional.
 
 #### Luis Manuel Peñaranda
 
-![Luis](https://lh3.googleusercontent.com/6GpfEoX_fcEft7Ad1sKdAVgwkg8tMWqDsjR_YchOVCuP8l2moiDlIGbibSRJg1kPJwG0iyozMHFXoAjQT_sc8g6w2WbwDa5WLUF_SB1cko_EahTzJteT6-gWJr8OqvvbRFzI_QHR2lH0uhTcCgGOZewsG8rmcZUSxaxNZBQz94FZXnhggA6VvZbmtse8LdURQD6E3LkUdOCTfZpU3Sj80skSA_Ec-mS0m0wInxRAdbOao-6pA67LOUwb3mCxvn6tVBvjRwf2Lzf01EdaKP6rPqbccXJIUw69XC5csyj7vuA7YuSgbj0j3Mna1EHv_PyfBbewLK8g_wtge54JKpAlo8DW9ul-9K3orPHWatEn0LxF2ymnQ5VhK-I8uhs1yVcetbbywkhs7zRn6-p7bhCdcE-88LuabePOaFUwoVelmHjYD1z8BW5wdUH4bqL61PLnhaBL0xj1zgn6e5R-9vwNLcIoAZVPBr9XtAQPt6NXwAG68up3KqLwx_U6zqxIzxP9H5GLXns1s2wpenTqCnN32xg-VnKyF8Z9kR2Mx7TUEfr60Ioqa35XAxWEmE2InfzqxfwB_6CGmS1x-dLAlTJhMbN_vlR1XTVsAQi5sI0WhpKCtNKqyo15f4Z-0eCBo6OtbvZ3LoEJNBVl6rgN77NyaELTbjYEK8lwoWohF_fEy6a33BaWFMqlzqbNvlI9jfY=w364-h647-no?authuser=0)
+![Luis](https://github.com/jceronb1/DonPepe-2021/blob/master/images/luis.jpeg)
 
 Tengo 21 años nací en el 7 de octubre de 1999 me desempeño como estudiante de noveno semestre de ingeniería de sistemas, mi interés en esta materia es aprender estrategias de desarrollo de aplicativos web.
 
