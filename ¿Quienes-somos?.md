@@ -16,7 +16,7 @@ Soy Andres Mauricio Garcia Mutis, Joven de nacionalidad Colombiana, nací el tre
 
 #### Anggie Carolina Correa Sánchez
 
-![https://github.com/jceronb1/DonPepe-2021/blob/master/images/anggie.jpeg](Anggie)
+![Anggie](https://github.com/jceronb1/DonPepe-2021/blob/master/images/anggie.jpeg)
 
 Nací el 26 de octubre de 1997 en Bogotá, Colombia. Estudiante de noveno semestre de ingeniería de sistemas de la universidad javeriana, considero la materia de computación móvil fundamental para mi desarrollo profesional.
 
