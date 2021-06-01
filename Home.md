@@ -1,5 +1,9 @@
 Hola, bienvenido a la wiki de Don Pepe.
 
+El backend de esta app esta en https://donpepe.herokuapp.com
+
+ES UN SERVIDOR HOBBY QUE ENTRA EN HIBERNACION SI NO ESTA SIENDO USADO, POR LO QUE SE DEMORA UNOS MINUTOS EN ATENDER EL PRIMER REQUEST. PERO LUEGO DE ESO DEBERIA FUNCIONAR SIN PROBLEMA
+
 # Presentación
 
 Don pepe es una aplicación móvil para android de venta y compra de productos.
